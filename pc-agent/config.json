@@ -1,0 +1,15 @@
+{
+  "adbPath": "",
+  "port": 5555,
+  "pollIntervalSec": 3,
+  "devicePollWhenOkSec": 8,
+  "probeTimeoutMs": 400,
+  "hotspotSubnetPrefix": "192.168.137.",
+  "hotspotGatewayIp": "192.168.137.1",
+  "scanFullHotspotSubnet": true,
+  "ensureHotspotOn": true,
+  "hotspotRestartCooldownSec": 60,
+  "cleanOfflineDevices": true,
+  "disconnectOtherHealthyTcp": false,
+  "logMaxBytes": 524288
+}

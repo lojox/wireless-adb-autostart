@@ -1,0 +1,22 @@
+# Build outputs
+dist/
+
+# Runtime state & logs (may contain local IPs, serials or usernames)
+pc-agent/state.json
+pc-agent/logs/
+pc-agent/*.tmp
+*.log
+
+# Locally downloaded platform-tools
+pc-agent/platform-tools/
+
+# ADB keys and credentials must never be committed
+adbkey
+adbkey.pub
+*.keystore
+*.p12
+
+# Editor / OS / workspace metadata
+.workbuddy/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+id=wireless_adb_autostart
+name=Wireless ADB AutoStart (无线ADB自启)
+version=v1.0.0
+versionCode=10000
+author=WorkBuddy
+description=开机自动开放固定端口 TCP ADB（默认5555），任意 Wi-Fi 联网即拉起，结果导向守护不打断正常会话，支持配置热加载与 Action 状态面板。兼容 SukiSU / KernelSU / Magisk / APatch。

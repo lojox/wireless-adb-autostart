@@ -1,0 +1,9 @@
+# Phone shell scripts MUST keep LF line endings
+*.sh text eol=lf
+*.prop text eol=lf
+
+# Windows scripts line endings
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.json text eol=lf
+*.md text eol=lf
